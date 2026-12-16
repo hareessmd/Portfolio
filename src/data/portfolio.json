@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "firstName": "Harees",
+    "lastName": "Mohammed",
+    "tagline": "Technical Consultant focused on Supply Chain, CRM, and Customer Services consulting. Currently I am exploring AI and supply chain technologies to learn how they can be integrated to drive business value."
+  },
+  "about": {
+    "paragraphs": [
+      "Technical Consultant with 4+ years of experience in Supply Chain, CRM, and Customer Services consulting. I blend analytics, automation, and storytelling to help organizations make faster, smarter decisions. Skilled in application development, and advanced analytics with deep expertise in OMP, Salesforce, SQL, and CRM tools. Proven record of leading cross-functional innovation projects, turning complex Demand Forecasting challenges into streamlined, integrating cross-platform functionalities (e.g., SAP interfaces, Salesforce automation), data-driven processes that deliver measurable improvements in forecasting, troubleshooting, and customer experience. Adept at training teams, streamlining processes, and creating scalable, tailored solutions for global enterprises.",
+      "I'm passionate about creating elegant solutions to complex problems, and I'm constantly learning new technologies and techniques to stay at the forefront of the ever-evolving web landscape."
+    ],
+    "cvUrl": "https://docs.google.com/document/d/1-qOBZK4fB85rf4BKZTUwVSfezeTtG9yx/edit?usp=sharing&ouid=112746308383797240093&rtpof=true&sd=true",
+    "highlights": [
+      {
+        "icon": "Code",
+        "title": "Application Development",
+        "description": "Specialized in designing and implementing scalable forecasting solutions within the OMP application. By leveraging OPAL scripting, SQL, and automation frameworks, I modernize legacy systems, enhance statistical forecast engines."
+      },
+      {
+        "icon": "User",
+        "title": "Project Management",
+        "description": "I ensure on-time delivery, efficient sprint execution, and transparent stakeholder communication. My proactive risk assessment and data visualization expertise drive measurable improvements in SLA accuracy, workload efficiency, and client satisfaction."
+      },
+      {
+        "icon": "Briefcase",
+        "title": "Work Experience",
+        "description": "As a Supply Chain Consultant at OMP, I’ve led initiatives to optimize forecasting performance, automate critical workflows, and reduce operational downtime."
+      }
+    ]
+  },
+  "skills": [
+    { "name": "OMP", "level": 80, "category": "Tools" },
+    { "name": "Salesforce", "level": 75, "category": "Tools" },
+    { "name": "PowerBI", "level": 70, "category": "Tools" },
+    { "name": "Jira", "level": 80, "category": "Tools" },
+    { "name": "Azure DevOps", "level": 80, "category": "Tools" },
+    { "name": "Git/GitHub", "level": 80, "category": "Tools" },
+    { "name": "DaVinci Resolve", "level": 65, "category": "Tools" },
+
+    { "name": "HTML/CSS", "level": 80, "category": "Languages & Frameworks" },
+    { "name": "OPAL Scripting", "level": 90, "category": "Languages & Frameworks" },
+    { "name": "VBA Excel", "level": 70, "category": "Languages & Frameworks" },
+    { "name": "JavaScript", "level": 65, "category": "Languages & Frameworks" },
+    { "name": "Tailwind CSS", "level": 65, "category": "Languages & Frameworks" },
+    { "name": "MySQL", "level": 90, "category": "Languages & Frameworks" },
+
+    { "name": "Demand Planning", "level": 80, "category": "Technical Expertise" },
+    { "name": "Sales & operations", "level": 70, "category": "Technical Expertise" },
+    { "name": "Root Cause Analysis", "level": 95, "category": "Technical Expertise" },
+    { "name": "Customer Services Operations", "level": 95, "category": "Technical Expertise" },
+    { "name": "Data Analysis & Visualization", "level": 85, "category": "Technical Expertise" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Analytical Processing: Data Warehouse",
+      "description": "Complete walkthrough of creating a data warehouse for client by designing a high-level dimensional model.",
+      "image": "/projects/final dashboard image.png",
+      "tags": ["Oracle", "Talend", "Tableau"],
+      "demoUrl": "https://hmohammed.notion.site/Online-Analytical-Processing-Data-Warehousing-27f28273ae39801ca863e2a7668d8f92",
+      "githubUrl": ""
+    },
+    {
+      "id": 2,
+      "title": "Harees Portfolio",
+      "description": "Personal portfolio website built with React, Vite and TailwindCSS to showcase my projects and skills.",
+      "image": "/projects/Portfolio_home.png",
+      "tags": ["React.js", "TailwindCSS", "Vite"],
+      "demoUrl": "#",
+      "githubUrl": "https://github.com/hareessmd/Portfolio.git"
+    }
+  ],
+  "contact": {
+    "intro": "Want to collaborate? Feel free to reach out. I'm always open to discussing new opportunities.",
+    "email": "hareessmd@gmail.com",
+    "phone": "+1 (716) 256-4203",
+    "location": "Atlanta, GA, USA",
+    "linkedinUrl": "https://www.linkedin.com/in/harees-basha-shaik-mohammed/"
+  },
+  "certifications": [
+    {
+      "name": "ITIL 4 Foundation",
+      "issuer": "AXELOS Global Best Practice",
+      "issued": "2025",
+      "logo": "/projects/itil.png"
+    },
+    {
+      "name": "Microsoft Certified: Azure Data Fundamentals",
+      "issuer": "Microsoft",
+      "issued": "2022",
+      "logo": "/projects/az900.png"
+    },
+    {
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "issuer": "Microsoft",
+      "issued": "2021",
+      "logo": "/projects/az.png"
+    },
+    {
+      "name": "Microsoft Certified: Power Platform Fundamentals",
+      "issuer": "Microsoft",
+      "issued": "2022",
+      "logo": "/projects/pl900.png"
+    },
+    {
+      "name": "Lean Six Sigma Green Belt",
+      "issuer": "Meliora Partners",
+      "issued": "2023",
+      "logo": "/projects/melioraconsultinggroup_logo.png"
+    },
+    {
+      "name": "Salesforce Trailblazer: Expeditioner",
+      "issuer": "Salesforce",
+      "issued": "2023",
+      "logo": "/projects/TH-Flogo.png"
+    }
+  ]
+}

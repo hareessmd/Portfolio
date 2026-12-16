@@ -1,35 +1,8 @@
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
+import content from "@/data/portfolio.json";
 
-const projects = [
-  {
-    id: 1,
-    title: "Analytical Processing: Data Warehouse",
-    description: "Complete walkthrough of creating a data warehouse for client by designing a high-level dimensional model.",
-    image: "/projects/final dashboard image.png",
-    tags: ["Oracle", "Talend", "Tableau"],
-    demoUrl: "https://hmohammed.notion.site/Online-Analytical-Processing-Data-Warehousing-27f28273ae39801ca863e2a7668d8f92",
-    githubUrl: "",
-  },
-  {
-    id: 2,
-    title: "Harees Portfolio",
-    description: "Personal portfolio website built with React, Vite and TailwindCSS to showcase my projects and skills.",
-    image: "/projects/Portfolio_home.png",
-    tags: ["React.js", "TailwindCSS", "Vite"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/hareessmd/Portfolio.git",
-  },
-  // {
-  //   id: 3,
-  //   title: "E-commerce Platform",
-  //   description:
-  //     "Full-featured e-commerce platform with user authentication and payment processing.",
-  //   image: "/projects/project3.png",
-  //   tags: ["React", "Node.js", "Stripe"],
-  //   demoUrl: "#",
-  //   githubUrl: "#",
-  // },
-];
+// Projects now live in src/data/portfolio.json
+const projects = content.projects;
 
 export const ProjectsSection = () => {
   return (
