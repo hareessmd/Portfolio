@@ -1,4 +1,7 @@
 import { ArrowDown } from "lucide-react";
+import content from "@/data/portfolio.json";
+
+const { hero } = content;
 
 export const HeroSection = () => {
   return (
@@ -12,17 +15,16 @@ export const HeroSection = () => {
             <span className="opacity-0 animate-fade-in"> Hi, I'm</span>
             <span className="text-primary opacity-0 animate-fade-in-delay-1">
               {" "}
-              Harees
+              {hero.firstName}
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2">
               {" "}
-              Mohammed
+              {hero.lastName}
             </span>
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            Technical Consultant focused on Supply Chain, CRM, and Customer Services consulting. 
-            Currently I am exploring AI and supply chain technologies to learn how they can be integrated to drive business value.
+            {hero.tagline}
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">

@@ -1,34 +1,12 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import content from "@/data/portfolio.json";
 
-const skills = [
+// Skills now live in src/data/portfolio.json
+const skills = content.skills;
 
-  // Tools
-  { name: "OMP", level: 80, category: "Tools" },
-  { name: "Salesforce", level: 75, category: "Tools" },
-  { name: "PowerBI", level: 70, category: "Tools" },
-  { name: "Jira", level: 80, category: "Tools" },
-  { name: "Azure DevOps", level: 80, category: "Tools" },
-  { name: "Git/GitHub", level: 80, category: "Tools" },
-  { name: "DaVinci Resolve", level: 65, category: "Tools" },
-
-  // Languages & Frameworks
-  { name: "HTML/CSS", level: 80, category: "Languages & Frameworks" },
-  { name: "OPAL Scripting", level: 90, category: "Languages & Frameworks" },
-  { name: "VBA Excel", level: 70, category: "Languages & Frameworks" },
-  { name: "JavaScript", level: 65, category: "Languages & Frameworks" },
-  { name: "Tailwind CSS", level: 65, category: "Languages & Frameworks" },
-  { name: "MySQL", level: 90, category: "Languages & Frameworks" },
-
-  // Technical Expertise
-  { name: "Demand Planning", level: 80, category: "Technical Expertise" },
-  { name: "Sales & operations", level: 70, category: "Technical Expertise" },
-  { name: "Root Cause Analysis", level: 95, category: "Technical Expertise" },
-  { name: "Customer Services Operations", level: 95, category: "Technical Expertise" },
-  { name: "Data Analysis & Visualization", level: 85, category: "Technical Expertise" },
-];
-
-const categories = ["all", "Tools", "Languages & Frameworks", "Technical Expertise"];
+// "all" first, then each category in the order it first appears in the data
+const categories = ["all", ...new Set(skills.map((skill) => skill.category))];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");

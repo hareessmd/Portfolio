@@ -11,6 +11,11 @@ import {
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
 import { useState } from "react";
+import content from "@/data/portfolio.json";
+
+const { contact } = content;
+// "+1 (716) 256-4203" -> "+17162564203", the form a phone's dialer needs
+const phoneDialable = contact.phone.replace(/[^\d+]/g, "");
 
 export const ContactSection = () => {
   const { toast } = useToast();
@@ -36,7 +41,7 @@ export const ContactSection = () => {
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          Want to collaborate? Feel free to reach out. I'm always open to discussing new opportunities.
+          {contact.intro}
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
@@ -54,10 +59,10 @@ export const ContactSection = () => {
                 <div className="leading-tight">
                   <h4 className="font-medium">Email</h4>
                   <a
-                    href="mailto:hareessmd@gmail.com"
+                    href={`mailto:${contact.email}`}
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    hareessmd@gmail.com
+                    {contact.email}
                   </a>
                 </div>
               </div>
@@ -70,10 +75,10 @@ export const ContactSection = () => {
                 <div className="leading-tight">
                   <h4 className="font-medium">Phone</h4>
                   <a
-                    href="tel:+17162564203"
+                    href={`tel:${phoneDialable}`}
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +1 (716) 256-4203
+                    {contact.phone}
                   </a>
                 </div>
               </div>
@@ -85,7 +90,7 @@ export const ContactSection = () => {
                 </div>
                 <div className="leading-tight">
                   <h4 className="font-medium">Location</h4>
-                  <span className="text-muted-foreground">Atlanta, GA, USA</span>
+                  <span className="text-muted-foreground">{contact.location}</span>
                 </div>
               </div>
             </div>
@@ -95,7 +100,7 @@ export const ContactSection = () => {
               {/* <h4 className="font-medium mb-4 text-center">Connect With Me</h4> */}
               <div className="flex justify-center w-full">
                 <a
-                  href="https://www.linkedin.com/in/harees-basha-shaik-mohammed/"
+                  href={contact.linkedinUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="p-3 rounded-full bg-primary/10 hover:bg-primary/20 transition-colors"
